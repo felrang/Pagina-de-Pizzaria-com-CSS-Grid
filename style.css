@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #3b0d14;
+}
+
+
+.container {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  width: 90%;
+  max-width: 900px;
+  background: #2e2e2e; 
+  padding: 30px;
+  color: #e6d3b3; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.1rem;
+  font-weight: 300;
+  opacity: 0.8;
+}
+
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+
+.pizza {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.pizza:hover {
+  transform: translateY(-6px) scale(1.02);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+
+.pizza img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+
+.pizza h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+
+.pizza p {
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+
+footer {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+.container {
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+header {
+  border-bottom: 1px solid rgba(230, 211, 179, 0.2);
+  padding-bottom: 10px;
+}
+
+.container {
+  backdrop-filter: blur(10px);
+}
+
+.pizza.active {
+  border: 1px solid #e6d3b3;
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.top-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.top-nav a {
+  color: #e6d3b3;
+  text-decoration: none;
+  padding: 6px 12px;
+  border: 1px solid rgba(230, 211, 179, 0.3);
+  border-radius: 20px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.top-nav a:hover {
+  background: rgba(230, 211, 179, 0.1);
+  transform: translateY(-2px);
+  border-color: #e6d3b3;
+}
+
+.top-nav a {
+  backdrop-filter: blur(5px);
+}
+
+footer a,
+footer a:visited {
+  color: #f5f5f5;
+}
+
+footer a {
+  color: #f5f5f5 !important;
+  text-decoration: none;
+  margin-left: 5px;
+  transition: 0.3s;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.pizza img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.pizza:hover img {
+  transform: scale(1.05);
+}
+
+header h1 {
+  font-size: 2.7rem;
+}
+
+footer a {
+  color: #f5f5f5;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
